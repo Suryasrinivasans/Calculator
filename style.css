@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+     display:grid;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 600px;
+    border: 2px solid black;
+}
+.icons{
+    display: grid;
+    grid-template-columns: 80px 80px 80px 80px;
+    grid-template-rows: 80px 80px 80px 80px ;
+    gap: 15px;
+}
+.item{
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.container input{
+    border: 2px solid black;
+    width: 370px;
+    height: 100px;
+    font-size: x-large;
+    padding:0 0 0 275px;
+}
